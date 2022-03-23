@@ -7,7 +7,6 @@ Run the following commands to setup the udev rules:
 sudo wget https://raw.githubusercontent.com/spraybot/spraybot_tools/main/udev/90-clearpath.rules -P /etc/udev/rules.d/
 # Rules for VectorNav
 sudo wget https://raw.githubusercontent.com/spraybot/spraybot_tools/main/udev/90-vectornav.rules -P /etc/udev/rules.d/
-
 # Rules for Pico
 sudo wget https://raw.githubusercontent.com/spraybot/spraybot_tools/main/udev/90-pico.rules -P /etc/udev/rules.d/
 
